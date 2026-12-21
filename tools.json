@@ -1,122 +1,86 @@
 [
   {
-    "name": "Nmap",
-    "category": "Reconnaissance",
-    "team": "Red Team",
-    "description": "Industry-standard network mapper for host discovery, port scanning, and service version detection.",
-    "command": "nmap -sC -sV -oN scan.txt 10.10.10.1",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://nmap.org"
+    "nombre": "Nmap",
+    "categoria": "Redes",
+    "descripcion": "Descubre equipos y puertos abiertos.",
+    "url": "https://nmap.org/"
   },
   {
-    "name": "Burp Suite",
-    "category": "Web AppSec",
-    "team": "Web AppSec",
-    "description": "Integrated platform for intercepting, inspecting, and modifying HTTP/S traffic during web security testing.",
-    "command": "burpsuite",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Freemium",
-    "url": "https://portswigger.net"
+    "nombre": "Wireshark",
+    "categoria": "Redes",
+    "descripcion": "Analiza el tráfico de red.",
+    "url": "https://www.wireshark.org/download.html"
   },
   {
-    "name": "Wireshark",
-    "category": "Network Analysis",
-    "team": "Blue Team",
-    "description": "Deep packet inspection network protocol analyzer for live traffic capture and offline PCAP forensics.",
-    "command": "wireshark -i eth0 -k",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://wireshark.org"
+    "nombre": "Suricata",
+    "categoria": "Defensa",
+    "descripcion": "Detecta y bloquea intrusiones.",
+    "url": "https://suricata.io/"
   },
   {
-    "name": "Metasploit Framework",
-    "category": "Exploitation",
-    "team": "Red Team",
-    "description": "World's most used penetration testing framework for developing, testing, and executing exploit code.",
-    "command": "msfconsole",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://metasploit.com"
+    "nombre": "ZAP",
+    "categoria": "Web",
+    "descripcion": "Busca fallos en aplicaciones web.",
+    "url": "https://www.zaproxy.org/"
   },
   {
-    "name": "OWASP ZAP",
-    "category": "Web AppSec",
-    "team": "Web AppSec",
-    "description": "Open-source web application security scanner and intercepting proxy maintained by OWASP.",
-    "command": "zaproxy",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://zaproxy.org"
+    "nombre": "Burp Suite Community",
+    "categoria": "Web",
+    "descripcion": "Proxy para probar aplicaciones web.",
+    "url": "https://portswigger.net/burp/communitydownload"
   },
   {
-    "name": "CyberChef",
-    "category": "Forensics & Crypto",
-    "team": "Blue Team",
-    "description": "The Cyber Swiss Army Knife web app for encoding, decoding, encryption, data carving, and malware analysis.",
-    "command": "Runs directly in browser",
-    "os": ["Web"],
-    "license": "Open Source",
-    "url": "https://github.io"
+    "nombre": "Kali Linux",
+    "categoria": "Sistemas",
+    "descripcion": "Distribución Linux para auditorías.",
+    "url": "https://www.kali.org/get-kali/"
   },
   {
-    "name": "SQLMap",
-    "category": "Exploitation",
-    "team": "Web AppSec",
-    "description": "Automated tool for detecting and exploiting SQL injection flaws and taking over database servers.",
-    "command": "sqlmap -u \"http://target.com\" --dbs",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://sqlmap.org"
+    "nombre": "Metasploit",
+    "categoria": "Pentesting",
+    "descripcion": "Pruebas de penetración autorizadas.",
+    "url": "https://www.metasploit.com/"
   },
   {
-    "name": "Nuclei",
-    "category": "Vulnerability Scanning",
-    "team": "Red Team",
-    "description": "Fast, customizable vulnerability scanner based on simple YAML-based templates by ProjectDiscovery.",
-    "command": "nuclei -u https://target.com -severity critical,high",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://projectdiscovery.io"
+    "nombre": "Hashcat",
+    "categoria": "Contraseñas",
+    "descripcion": "Recupera y audita contraseñas.",
+    "url": "https://hashcat.net/hashcat/"
   },
   {
-    "name": "YARA",
-    "category": "Malware Analysis",
-    "team": "Blue Team",
-    "description": "Pattern-matching Swiss Army knife for malware researchers to identify and classify malware families.",
-    "command": "yara -r rules.yar /suspicious/directory/",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://github.io"
+    "nombre": "John the Ripper",
+    "categoria": "Contraseñas",
+    "descripcion": "Detecta contraseñas débiles.",
+    "url": "https://www.openwall.com/john/"
   },
   {
-    "name": "Shodan",
-    "category": "OSINT",
-    "team": "OSINT",
-    "description": "Search engine for Internet-connected devices, exposed servers, cameras, and industrial control systems.",
-    "command": "shodan search apache country:AR",
-    "os": ["Web", "CLI"],
-    "license": "Freemium",
-    "url": "https://shodan.io"
+    "nombre": "KeePassXC",
+    "categoria": "Contraseñas",
+    "descripcion": "Gestor de contraseñas local.",
+    "url": "https://keepassxc.org/"
   },
   {
-    "name": "Maltego",
-    "category": "OSINT",
-    "team": "OSINT",
-    "description": "Visual link analysis and data mining platform for gathering intelligence on domains, IPs, and people.",
-    "command": "maltego",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Freemium",
-    "url": "https://maltego.com"
+    "nombre": "CyberChef",
+    "categoria": "Análisis",
+    "descripcion": "Codifica, decodifica y transforma datos.",
+    "url": "https://gchq.github.io/CyberChef/"
   },
   {
-    "name": "Volatility",
-    "category": "Memory Forensics",
-    "team": "Blue Team",
-    "description": "Advanced memory forensics framework for incident response and malware extraction from RAM dumps.",
-    "command": "vol -f memory.dmp windows.pslist",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://volatilityfoundation.org"
+    "nombre": "VirusTotal",
+    "categoria": "Análisis",
+    "descripcion": "Analiza archivos y enlaces sospechosos.",
+    "url": "https://www.virustotal.com/"
+  },
+  {
+    "nombre": "Have I Been Pwned",
+    "categoria": "Defensa",
+    "descripcion": "Comprueba si tu correo apareció en filtraciones.",
+    "url": "https://haveibeenpwned.com/"
+  },
+  {
+    "nombre": "OWASP Cheat Sheets",
+    "categoria": "Aprendizaje",
+    "descripcion": "Guías de desarrollo seguro.",
+    "url": "https://cheatsheetseries.owasp.org/"
   }
 ]
