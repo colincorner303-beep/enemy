@@ -30,24 +30,24 @@
     "url": "https://wireshark.org"
   },
   {
-    "name": "ffuf",
-    "category": "Fuzzing",
-    "team": "Web AppSec",
-    "description": "Fast web fuzzer written in Go for directory discovery, virtual host enumeration, and parameter fuzzing.",
-    "command": "ffuf -u https://target.com -w wordlist.txt",
+    "name": "Metasploit Framework",
+    "category": "Exploitation",
+    "team": "Red Team",
+    "description": "World's most used penetration testing framework for developing, testing, and executing exploit code.",
+    "command": "msfconsole",
     "os": ["Linux", "Windows", "macOS"],
     "license": "Open Source",
-    "url": "https://github.com"
+    "url": "https://metasploit.com"
   },
   {
-    "name": "Amass",
-    "category": "OSINT",
-    "team": "OSINT",
-    "description": "In-depth attack surface mapping and asset discovery using open-source intelligence and active reconnaissance.",
-    "command": "amass enum -passive -d example.com",
+    "name": "OWASP ZAP",
+    "category": "Web AppSec",
+    "team": "Web AppSec",
+    "description": "Open-source web application security scanner and intercepting proxy maintained by OWASP.",
+    "command": "zaproxy",
     "os": ["Linux", "Windows", "macOS"],
     "license": "Open Source",
-    "url": "https://github.com"
+    "url": "https://zaproxy.org"
   },
   {
     "name": "CyberChef",
@@ -70,14 +70,14 @@
     "url": "https://sqlmap.org"
   },
   {
-    "name": "BloodHound",
-    "category": "Active Directory",
+    "name": "Nuclei",
+    "category": "Vulnerability Scanning",
     "team": "Red Team",
-    "description": "Uses graph theory to reveal hidden and unintended privilege escalation paths in Active Directory environments.",
-    "command": "bloodhound-python -u user -p pass -d domain.local -c All",
+    "description": "Fast, customizable vulnerability scanner based on simple YAML-based templates by ProjectDiscovery.",
+    "command": "nuclei -u https://target.com -severity critical,high",
     "os": ["Linux", "Windows", "macOS"],
     "license": "Open Source",
-    "url": "https://github.com"
+    "url": "https://projectdiscovery.io"
   },
   {
     "name": "YARA",
@@ -90,33 +90,33 @@
     "url": "https://github.io"
   },
   {
-    "name": "Sherlock",
+    "name": "Shodan",
     "category": "OSINT",
     "team": "OSINT",
-    "description": "Hunt down social media accounts by username across hundreds of social networks.",
-    "command": "sherlock target_username",
-    "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://github.com"
+    "description": "Search engine for Internet-connected devices, exposed servers, cameras, and industrial control systems.",
+    "command": "shodan search apache country:AR",
+    "os": ["Web", "CLI"],
+    "license": "Freemium",
+    "url": "https://shodan.io"
   },
   {
-    "name": "Nuclei",
-    "category": "Vulnerability Scanning",
-    "team": "Red Team",
-    "description": "Fast, customizable vulnerability scanner based on simple YAML-based templates.",
-    "command": "nuclei -u https://target.com -severity critical,high",
+    "name": "Maltego",
+    "category": "OSINT",
+    "team": "OSINT",
+    "description": "Visual link analysis and data mining platform for gathering intelligence on domains, IPs, and people.",
+    "command": "maltego",
     "os": ["Linux", "Windows", "macOS"],
-    "license": "Open Source",
-    "url": "https://github.com"
+    "license": "Freemium",
+    "url": "https://maltego.com"
   },
   {
-    "name": "Volatility 3",
+    "name": "Volatility",
     "category": "Memory Forensics",
     "team": "Blue Team",
     "description": "Advanced memory forensics framework for incident response and malware extraction from RAM dumps.",
     "command": "vol -f memory.dmp windows.pslist",
     "os": ["Linux", "Windows", "macOS"],
     "license": "Open Source",
-    "url": "https://github.com"
+    "url": "https://volatilityfoundation.org"
   }
 ]
