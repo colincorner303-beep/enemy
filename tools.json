@@ -1,86 +1,86 @@
 [
   {
-    "nombre": "Nmap",
-    "categoria": "Redes",
-    "descripcion": "Descubre equipos y puertos abiertos.",
+    "name": "Nmap",
+    "category": "Networks",
+    "description": "Discovers hosts and open ports.",
     "url": "https://nmap.org/"
   },
   {
-    "nombre": "Wireshark",
-    "categoria": "Redes",
-    "descripcion": "Analiza el tráfico de red.",
+    "name": "Wireshark",
+    "category": "Networks",
+    "description": "Analyzes network traffic.",
     "url": "https://www.wireshark.org/download.html"
   },
   {
-    "nombre": "Suricata",
-    "categoria": "Defensa",
-    "descripcion": "Detecta y bloquea intrusiones.",
+    "name": "Suricata",
+    "category": "Defense",
+    "description": "Detects and blocks intrusions.",
     "url": "https://suricata.io/"
   },
   {
-    "nombre": "ZAP",
-    "categoria": "Web",
-    "descripcion": "Busca fallos en aplicaciones web.",
+    "name": "ZAP",
+    "category": "Web",
+    "description": "Finds flaws in web applications.",
     "url": "https://www.zaproxy.org/"
   },
   {
-    "nombre": "Burp Suite Community",
-    "categoria": "Web",
-    "descripcion": "Proxy para probar aplicaciones web.",
+    "name": "Burp Suite Community",
+    "category": "Web",
+    "description": "Proxy for testing web applications.",
     "url": "https://portswigger.net/burp/communitydownload"
   },
   {
-    "nombre": "Kali Linux",
-    "categoria": "Sistemas",
-    "descripcion": "Distribución Linux para auditorías.",
+    "name": "Kali Linux",
+    "category": "Systems",
+    "description": "Linux distribution for security auditing.",
     "url": "https://www.kali.org/get-kali/"
   },
   {
-    "nombre": "Metasploit",
-    "categoria": "Pentesting",
-    "descripcion": "Pruebas de penetración autorizadas.",
+    "name": "Metasploit",
+    "category": "Pentesting",
+    "description": "Authorized penetration testing.",
     "url": "https://www.metasploit.com/"
   },
   {
-    "nombre": "Hashcat",
-    "categoria": "Contraseñas",
-    "descripcion": "Recupera y audita contraseñas.",
+    "name": "Hashcat",
+    "category": "Passwords",
+    "description": "Recovers and audits passwords.",
     "url": "https://hashcat.net/hashcat/"
   },
   {
-    "nombre": "John the Ripper",
-    "categoria": "Contraseñas",
-    "descripcion": "Detecta contraseñas débiles.",
+    "name": "John the Ripper",
+    "category": "Passwords",
+    "description": "Detects weak passwords.",
     "url": "https://www.openwall.com/john/"
   },
   {
-    "nombre": "KeePassXC",
-    "categoria": "Contraseñas",
-    "descripcion": "Gestor de contraseñas local.",
+    "name": "KeePassXC",
+    "category": "Passwords",
+    "description": "Offline password manager.",
     "url": "https://keepassxc.org/"
   },
   {
-    "nombre": "CyberChef",
-    "categoria": "Análisis",
-    "descripcion": "Codifica, decodifica y transforma datos.",
+    "name": "CyberChef",
+    "category": "Analysis",
+    "description": "Encodes, decodes and transforms data.",
     "url": "https://gchq.github.io/CyberChef/"
   },
   {
-    "nombre": "VirusTotal",
-    "categoria": "Análisis",
-    "descripcion": "Analiza archivos y enlaces sospechosos.",
+    "name": "VirusTotal",
+    "category": "Analysis",
+    "description": "Scans suspicious files and links.",
     "url": "https://www.virustotal.com/"
   },
   {
-    "nombre": "Have I Been Pwned",
-    "categoria": "Defensa",
-    "descripcion": "Comprueba si tu correo apareció en filtraciones.",
+    "name": "Have I Been Pwned",
+    "category": "Defense",
+    "description": "Checks whether your email appeared in a breach.",
     "url": "https://haveibeenpwned.com/"
   },
   {
-    "nombre": "OWASP Cheat Sheets",
-    "categoria": "Aprendizaje",
-    "descripcion": "Guías de desarrollo seguro.",
+    "name": "OWASP Cheat Sheets",
+    "category": "Learning",
+    "description": "Secure development guides.",
     "url": "https://cheatsheetseries.owasp.org/"
   }
 ]
