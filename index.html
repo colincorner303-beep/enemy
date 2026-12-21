@@ -1,422 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ENEMY | Cybersecurity Arsenal</title>
-  <style>
-    :root {
-      --bg-main: #09090b;
-      --bg-card: #121215;
-      --bg-code: #050507;
-      --border: #27272a;
-      --accent: #dc2626;
-      --accent-hover: #ef4444;
-      --accent-soft: rgba(220, 38, 38, 0.12);
-      --text-main: #f4f4f5;
-      --text-muted: #a1a1aa;
-      --text-dim: #71717a;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      background-color: var(--bg-main);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      line-height: 1.5;
-    }
-
-    .epigraph {
-      background: #0e0e11;
-      border-bottom: 1px solid var(--border);
-      padding: 10px 16px;
-      text-align: center;
-      font-style: italic;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      letter-spacing: 0.03em;
-    }
-
-    header {
-      background: rgba(9, 9, 11, 0.85);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-inner {
-      max-width: 1150px;
-      margin: 0 auto;
-      padding: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .pulse-dot {
-      width: 11px;
-      height: 11px;
-      background: var(--accent);
-      border-radius: 50%;
-      box-shadow: 0 0 12px var(--accent);
-    }
-
-    .brand h1 {
-      font-size: 1.6rem;
-      font-weight: 900;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-    }
-
-    .brand p {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    .search-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 14px;
-      color: var(--text-main);
-      font-size: 0.9rem;
-      width: 100%;
-      max-width: 340px;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .search-box:focus {
-      border-color: var(--accent);
-    }
-
-    main {
-      max-width: 1150px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 32px 20px;
-      flex-grow: 1;
-    }
-
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      padding: 7px 14px;
-      border-radius: 6px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .filter-btn:hover {
-      border-color: #52525b;
-      color: var(--text-main);
-    }
-
-    .filter-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    .counter {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.8rem;
-      color: var(--text-dim);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.15s ease, border-color 0.2s ease;
-    }
-
-    .card:hover {
-      border-color: rgba(220, 38, 38, 0.6);
-      transform: translateY(-2px);
-    }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-    }
-
-    .badge {
-      background: var(--accent-soft);
-      color: #f87171;
-      border: 1px solid rgba(220, 38, 38, 0.3);
-      font-family: monospace;
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      padding: 3px 8px;
-      border-radius: 4px;
-    }
-
-    .team-tag {
-      font-size: 0.75rem;
-      color: var(--text-dim);
-      font-weight: 600;
-    }
-
-    .card h2 {
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-    }
-
-    .card h2 a {
-      color: var(--text-main);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: color 0.2s;
-    }
-
-    .card:hover h2 a {
-      color: var(--accent-hover);
-    }
-
-    .desc {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-    }
-
-    .cmd-box {
-      background: var(--bg-code);
-      border: 1px solid #1f1f23;
-      border-radius: 8px;
-      padding: 8px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    .cmd-box code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.78rem;
-      color: #e4e4e7;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .copy-btn {
-      background: #18181b;
-      border: 1px solid #3f3f46;
-      color: var(--text-muted);
-      font-size: 0.7rem;
-      padding: 4px 9px;
-      border-radius: 5px;
-      cursor: pointer;
-      flex-shrink: 0;
-      transition: all 0.15s;
-    }
-
-    .copy-btn:hover {
-      background: #27272a;
-      color: #fff;
-    }
-
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      font-family: monospace;
-      font-size: 0.72rem;
-      color: var(--text-dim);
-    }
-
-    .empty {
-      text-align: center;
-      padding: 60px 20px;
-      color: var(--text-dim);
-      display: none;
-    }
-
-    footer {
-      border-top: 1px solid #18181b;
-      padding: 24px;
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--text-dim);
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENEMY</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;800&family=EB+Garamond&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#140c08;color:#f0e2c4;font:1.1rem "EB Garamond",Georgia,serif}
+header{text-align:center;padding:32px 16px}
+blockquote{margin:0;font-style:italic;font-size:1.4rem;color:#c9a45c}
+h1{font:800 clamp(3.5rem,14vw,9rem) Cinzel,serif;letter-spacing:.15em;margin:8px 0}
+input{font:inherit;width:min(420px,90%);padding:10px 14px;background:#24160e;color:inherit;border:1px solid #c9a45c}
+main{max-width:1200px;margin:auto;padding:0 16px 260px;border-inline:18px solid #4a2c18}
+h2{font:500 1.2rem Cinzel,serif;margin:28px 0 8px;color:#c9a45c}
+.shelf{display:flex;align-items:flex-end;gap:4px;overflow-x:auto;padding:12px 12px 0;min-height:250px;background:#24160e;border-bottom:18px solid #6b4226;box-shadow:inset 0 14px 24px #0009}
+.book{flex:0 0 58px;height:230px;writing-mode:vertical-rl;font:500 .95rem Cinzel,serif;color:#fff;background:var(--c);border:0;border-block:8px double #c9a45c;border-radius:4px 4px 0 0;cursor:pointer}
+.book:hover,.book:focus-visible{translate:0 -10px;outline:2px solid #f0e2c4}
+.filler{flex:1 0 14px;max-width:26px;background:var(--c);opacity:.45;pointer-events:none}
+#card{position:fixed;inset:auto 16px 16px;max-width:520px;margin:auto;padding:18px 22px;background:#f0e2c4;color:#24160e;box-shadow:0 8px 40px #000}
+#card h3{margin:0;font-family:Cinzel,serif}
+#card a{color:#7a1f1f;font-weight:700;margin-right:20px}
+#card button{font:inherit}
+footer{text-align:center;padding:20px}
+</style>
 </head>
 <body>
+<header>
+  <blockquote>“Betrayal never comes from an enemy.”</blockquote>
+  <h1>ENEMY</h1>
+  <input id="search" type="search" placeholder="Search the library" aria-label="Search the library">
+</header>
+<main id="library"></main>
+<div id="card" hidden role="dialog" aria-live="polite">
+  <h3 id="name"></h3>
+  <p id="desc"></p>
+  <a id="link" target="_blank" rel="noopener noreferrer">Open official website</a>
+  <button id="close">Close</button>
+</div>
+<footer>Use these tools only on systems you own or have written permission to test.</footer>
+<script>
+const $ = id => document.getElementById(id);
+const colors = ["#6e1f24","#1f3d5c","#2f4f37","#54305c","#7a4a16","#2d2d35"];
+let tools = [];
 
-  <div class="epigraph">"Betrayal never comes from an enemy."</div>
+const make = (tag, props) => Object.assign(document.createElement(tag), props);
+const paint = (el, i) => { el.style.setProperty("--c", colors[i % colors.length]); return el; };
 
-  <header>
-    <div class="header-inner">
-      <div class="brand">
-        <div class="pulse-dot"></div>
-        <div>
-          <h1>ENEMY</h1>
-          <p>Curated Cybersecurity & Threat Intelligence Library</p>
-        </div>
-      </div>
-      <input type="text" id="searchInput" class="search-box" placeholder="Search tools, commands, or categories...">
-    </div>
-  </header>
+function open(t) {
+  $("name").textContent = t.name;
+  $("desc").textContent = t.description;
+  $("link").href = t.url;
+  $("card").hidden = false;
+}
 
-  <main>
-    <div class="toolbar">
-      <div class="filters" id="filterButtons">
-        <button data-filter="ALL" class="filter-btn active">All</button>
-        <button data-filter="Red Team" class="filter-btn">Red Team</button>
-        <button data-filter="Blue Team" class="filter-btn">Blue Team</button>
-        <button data-filter="OSINT" class="filter-btn">OSINT</button>
-        <button data-filter="Web AppSec" class="filter-btn">Web AppSec</button>
-      </div>
-      <span id="toolCount" class="counter">Loading arsenal...</span>
-    </div>
-
-    <div id="toolsGrid" class="grid"></div>
-    <div id="emptyState" class="empty">No tools matched your search criteria.</div>
-  </main>
-
-  <footer>
-    ENEMY Project — For educational purposes and authorized security assessments only.
-  </footer>
-
-  <script>
-    let allTools = [];
-    let currentFilter = 'ALL';
-
-    async function loadTools() {
-      try {
-        const res = await fetch('./tools.json');
-        allTools = await res.json();
-        renderTools();
-      } catch (err) {
-        document.getElementById('toolCount').textContent = 'Error loading tools.json';
-      }
-    }
-
-    function copyCommand(btn, text) {
-      navigator.clipboard.writeText(text);
-      const original = btn.textContent;
-      btn.textContent = 'Copied!';
-      btn.style.color = '#f87171';
-      btn.style.borderColor = '#dc2626';
-      setTimeout(() => {
-        btn.textContent = original;
-        btn.style.color = '';
-        btn.style.borderColor = '';
-      }, 1400);
-    }
-
-    function renderTools() {
-      const query = document.getElementById('searchInput').value.toLowerCase();
-      const grid = document.getElementById('toolsGrid');
-      const emptyState = document.getElementById('emptyState');
-      const countLabel = document.getElementById('toolCount');
-
-      const filtered = allTools.filter(tool => {
-        const matchesFilter = currentFilter === 'ALL' || tool.team === currentFilter || tool.category === currentFilter;
-        const matchesSearch = tool.name.toLowerCase().includes(query) ||
-                              tool.description.toLowerCase().includes(query) ||
-                              tool.category.toLowerCase().includes(query) ||
-                              tool.command.toLowerCase().includes(query);
-        return matchesFilter && matchesSearch;
-      });
-
-      countLabel.textContent = `Showing ${filtered.length} of ${allTools.length} tools`;
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        emptyState.style.display = 'block';
-        return;
-      }
-
-      emptyState.style.display = 'none';
-      grid.innerHTML = filtered.map(tool => `
-        <div class="card">
-          <div>
-            <div class="card-top">
-              <span class="badge">${tool.category}</span>
-              <span class="team-tag">${tool.team}</span>
-            </div>
-            <h2>
-              <a href="${tool.url}" target="_blank" rel="noopener noreferrer">
-                ${tool.name} <span>↗</span>
-              </a>
-            </h2>
-            <p class="desc">${tool.description}</p>
-          </div>
-          <div>
-            <div class="cmd-box">
-              <code>${tool.command}</code>
-              <button class="copy-btn" onclick="copyCommand(this, '${tool.command.replace(/'/g, "\\'")}')">Copy</button>
-            </div>
-            <div class="card-footer">
-              <span>OS: ${tool.os.join(' / ')}</span>
-              <span>${tool.license}</span>
-            </div>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    document.getElementById('searchInput').addEventListener('input', renderTools);
-
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        e.target.classList.add('active');
-        currentFilter = e.target.dataset.filter;
-        renderTools();
-      });
+function render() {
+  const q = $("search").value.toLowerCase();
+  const found = tools.filter(t => (t.name + " " + t.category + " " + t.description).toLowerCase().includes(q));
+  $("library").replaceChildren();
+  [...new Set(found.map(t => t.category))].forEach((cat, n) => {
+    const shelf = make("div", {className: "shelf"});
+    found.filter(t => t.category === cat).forEach((t, i) => {
+      const book = paint(make("button", {className: "book", textContent: t.name}), n + i);
+      book.onclick = () => open(t);
+      shelf.append(book);
     });
+    // decorative books to fill the shelf
+    for (let i = 0; i < 40; i++) {
+      const f = paint(make("span", {className: "filler"}), i * 5 + n);
+      f.style.height = 150 + (i * 37 + n * 23) % 80 + "px";
+      shelf.append(f);
+    }
+    $("library").append(make("h2", {textContent: cat}), shelf);
+  });
+  if (!found.length) $("library").append(make("p", {textContent: "No books found. Try another word."}));
+}
 
-    loadTools();
-  </script>
+fetch("tools.json")
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(data => { tools = data; render(); })
+  .catch(() => $("library").textContent = "Could not load tools.json. Open this page through a local server.");
+
+$("search").oninput = render;
+$("close").onclick = () => $("card").hidden = true;
+</script>
 </body>
 </html>
