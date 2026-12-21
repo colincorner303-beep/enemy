@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Nmap",
+    "category": "Reconnaissance",
+    "team": "Red Team",
+    "description": "Industry-standard network mapper for host discovery, port scanning, and service version detection.",
+    "command": "nmap -sC -sV -oN scan.txt 10.10.10.1",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://nmap.org"
+  },
+  {
+    "name": "Burp Suite",
+    "category": "Web AppSec",
+    "team": "Web AppSec",
+    "description": "Integrated platform for intercepting, inspecting, and modifying HTTP/S traffic during web security testing.",
+    "command": "burpsuite",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Freemium",
+    "url": "https://portswigger.net"
+  },
+  {
+    "name": "Wireshark",
+    "category": "Network Analysis",
+    "team": "Blue Team",
+    "description": "Deep packet inspection network protocol analyzer for live traffic capture and offline PCAP forensics.",
+    "command": "wireshark -i eth0 -k",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://wireshark.org"
+  },
+  {
+    "name": "ffuf",
+    "category": "Fuzzing",
+    "team": "Web AppSec",
+    "description": "Fast web fuzzer written in Go for directory discovery, virtual host enumeration, and parameter fuzzing.",
+    "command": "ffuf -u https://target.com -w wordlist.txt",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.com"
+  },
+  {
+    "name": "Amass",
+    "category": "OSINT",
+    "team": "OSINT",
+    "description": "In-depth attack surface mapping and asset discovery using open-source intelligence and active reconnaissance.",
+    "command": "amass enum -passive -d example.com",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.com"
+  },
+  {
+    "name": "CyberChef",
+    "category": "Forensics & Crypto",
+    "team": "Blue Team",
+    "description": "The Cyber Swiss Army Knife web app for encoding, decoding, encryption, data carving, and malware analysis.",
+    "command": "Runs directly in browser",
+    "os": ["Web"],
+    "license": "Open Source",
+    "url": "https://github.io"
+  },
+  {
+    "name": "SQLMap",
+    "category": "Exploitation",
+    "team": "Web AppSec",
+    "description": "Automated tool for detecting and exploiting SQL injection flaws and taking over database servers.",
+    "command": "sqlmap -u \"http://target.com\" --dbs",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://sqlmap.org"
+  },
+  {
+    "name": "BloodHound",
+    "category": "Active Directory",
+    "team": "Red Team",
+    "description": "Uses graph theory to reveal hidden and unintended privilege escalation paths in Active Directory environments.",
+    "command": "bloodhound-python -u user -p pass -d domain.local -c All",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.com"
+  },
+  {
+    "name": "YARA",
+    "category": "Malware Analysis",
+    "team": "Blue Team",
+    "description": "Pattern-matching Swiss Army knife for malware researchers to identify and classify malware families.",
+    "command": "yara -r rules.yar /suspicious/directory/",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.io"
+  },
+  {
+    "name": "Sherlock",
+    "category": "OSINT",
+    "team": "OSINT",
+    "description": "Hunt down social media accounts by username across hundreds of social networks.",
+    "command": "sherlock target_username",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.com"
+  },
+  {
+    "name": "Nuclei",
+    "category": "Vulnerability Scanning",
+    "team": "Red Team",
+    "description": "Fast, customizable vulnerability scanner based on simple YAML-based templates.",
+    "command": "nuclei -u https://target.com -severity critical,high",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.com"
+  },
+  {
+    "name": "Volatility 3",
+    "category": "Memory Forensics",
+    "team": "Blue Team",
+    "description": "Advanced memory forensics framework for incident response and malware extraction from RAM dumps.",
+    "command": "vol -f memory.dmp windows.pslist",
+    "os": ["Linux", "Windows", "macOS"],
+    "license": "Open Source",
+    "url": "https://github.com"
+  }
+]
